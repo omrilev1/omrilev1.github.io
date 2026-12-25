@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Omri Lev</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Omri Lev, postdoctoral fellow at the Weizmann Institute of Science. Research in differential privacy, machine learning, optimization and cryptography.">
+<meta property="og:title" content="Omri Lev">
+<meta property="og:description" content="Postdoctoral fellow at the Weizmann Institute of Science, working on efficient, provably private machine learning.">
+<meta property="og:image" content="https://omrilev1.github.io/photo.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav aria-label="Main">
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#background">Background</a>
+  </nav>
+  <div class="hero">
+    <div class="intro">
+      <h1>Omri Lev</h1>
+      <p class="role">Postdoctoral fellow, Weizmann Institute of Science</p>
+      <p>I develop efficient and provably private machine learning systems, working with Professor <a href="https://www.wisdom.weizmann.ac.il/~naor/">Moni Naor</a>. Before that, I completed my PhD in Electrical Engineering and Computer Science at MIT, advised by Professor <a href="https://www.ashiawilson.com/">Ashia Wilson</a>.</p>
+      <p class="links">
+        <a href="mailto:omri.lev@weizmann.ac.il">omri.lev@weizmann.ac.il</a>
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=-7Ge-CQAAAAJ">Google Scholar</a>
+        <a href="https://github.com/omrilev1">GitHub</a>
+        <a href="https://www.linkedin.com/in/omri-lev-a514b0a3/">LinkedIn</a>
+        <!-- To add a CV: upload cv.pdf next to this file, then remove these comment marks.
+        <a href="cv.pdf">CV</a>
+        -->
+      </p>
+    </div>
+    <img src="photo.jpg" width="968" height="1223" alt="Portrait of Omri Lev">
+  </div>
+</header>
+
+<main>
+<section id="research">
+  <h2>Research</h2>
+  <div>
+    <p>My research interests lie at the intersection of machine learning, differential privacy, optimization, and cryptography. I am interested in bridging theory and practice by developing mathematically grounded methods to address important real-world challenges. My research also draws on my background in information theory and signal processing.</p>
+    <p>My current interests are:</p>
+    <ul>
+      <li>Randomized sketching for differential privacy, optimization, and cryptography</li>
+      <li>Privacy-preserving machine learning: differential privacy, machine unlearning, and private inference</li>
+      <li>Optimization methods in machine learning</li>
+      <li>Modern topics in information theory and signal processing</li>
+    </ul>
+  </div>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <div>
+    <h3>Privacy and machine learning</h3>
+
+    <!-- To add a paper, copy one <article> block and edit it. -->
+    <article>
+      <h4>Near-Optimal Private Linear Regression via Iterative Hessian Mixing</h4>
+      <p class="by"><b>Omri Lev</b>, Moshe Shenfeld, Vishwak Srinivasan, Katrina Ligett, Ashia C. Wilson</p>
+      <p class="venue">ICML 2026 <mark>Spotlight</mark></p>
+      <p>A differentially private least squares method built on Gaussian sketches, with tighter error bounds than the AdaSSP baseline.</p>
+      <p class="links"><a href="https://arxiv.org/abs/2601.07545">arXiv</a> <a href="https://github.com/omrilev1/HessianMix">Code</a> <a href="https://tpdp.journalprivacyconfidentiality.org/2026/">Early version, TPDP 2026</a></p>
+    </article>
+
+    <article>
+      <h4>The Fast Mixing Mechanism for Differential Privacy</h4>
+      <p class="by"><b>Omri Lev</b>, Moshe Shenfeld, Vishwak Srinivasan, Katrina Ligett, Ashia C. Wilson</p>
+      <p class="venue">Preprint, 2026. Under submission</p>
+      <p>A private sketching mechanism based on fast transforms, which speeds up differentially private linear regression.</p>
+      <p class="links"><a href="https://arxiv.org/abs/2605.30600">arXiv</a> <a href="https://github.com/omrilev1/FastMix">Code</a></p>
+    </article>
+
+    <article>
+      <h4>The Gaussian Mixing Mechanism: Rényi Differential Privacy via Gaussian Sketches</h4>
+      <p class="by"><b>Omri Lev</b>, Vishwak Srinivasan, Moshe Shenfeld, Katrina Ligett, Ayush Sekhari, Ashia C. Wilson</p>
+      <p class="venue">NeurIPS 2025</p>
+      <p>A sharper privacy analysis of multiplying data by a random Gaussian matrix, and what it gains in linear regression.</p>
+      <p class="links"><a href="https://arxiv.org/abs/2505.24603">arXiv</a> <a href="https://github.com/omrilev1/GaussMix">Code</a> <a href="https://tpdp.journalprivacyconfidentiality.org/2025/">Early version, TPDP 2025</a></p>
+    </article>
+
+    <article>
+      <h4>Influence Estimation in Statistical Models Using the Fisher Information Matrix</h4>
+      <p class="by"><b>Omri Lev</b>, Ashia C. Wilson</p>
+      <p class="venue">Transactions on Machine Learning Research (TMLR)</p>
+      <p>Faster estimates of how training data influence a fitted statistical model.</p>
+      <p class="links"><a href="https://openreview.net/forum?id=1kYIBaXCG8">Paper</a> <a href="https://github.com/omrilev1/Approximate-Fisher-Influence">Code</a> <a href="https://sites.google.com/view/robustness-workshop-mit/home">Early version, MIT workshop</a></p>
+    </article>
+
+    <h3>Information theory and signal processing</h3>
+    <ul class="papers">
+      <li><a href="https://ieeexplore.ieee.org/document/11464502">Near-Optimal Online Gain Control for Modulo ADCs</a>
+        <span><b>Omri Lev</b>, Amir Weiss. ICASSP 2026</span></li>
+      <li><a href="https://ieeexplore.ieee.org/document/10735292">On the Capacity of Scalar Gaussian Channels Subject to State Obfuscation</a>
+        <span><b>Omri Lev</b>, Matthew Ho, Ligong Wang, Gregory W. Wornell. Allerton Conference 2024</span></li>
+      <li><a href="https://www.mdpi.com/1099-4300/25/11/1522">Energy-Limited Joint Source–Channel Coding of Gaussian Sources over Gaussian Channels with Unknown Noise Level</a>
+        <span><b>Omri Lev</b>, Anatoly Khina. Entropy 25(11), 2023</span></li>
+      <li><a href="https://ieeexplore.ieee.org/document/9791327">Energy-Limited Joint Source–Channel Coding via Analog Pulse Position Modulation</a>
+        <span><b>Omri Lev</b>, Anatoly Khina. IEEE Transactions on Communications 70(8), 2022. <a href="https://ieeexplore.ieee.org/document/9611360">Conference version, ITW 2021</a></span></li>
+      <li><a href="https://ieeexplore.ieee.org/document/9834383">Universal Joint Source–Channel Coding Under an Input Energy Constraint</a>
+        <span><b>Omri Lev</b>, Anatoly Khina. ISIT 2022</span></li>
+      <li><a href="https://ieeexplore.ieee.org/document/9606456">Schemes for LQG Control Over Gaussian Channels With Side Information</a>
+        <span><b>Omri Lev</b>, Anatoly Khina. International Symposium on Problems of Redundancy in Information and Control Systems 2021</span></li>
+      <li><a href="https://ieeexplore.ieee.org/document/9366175">Gauss–Markov Source Tracking With Side Information: Lower Bounds</a>
+        <span><b>Omri Lev</b>, Anatoly Khina. ISITA 2020</span></li>
+      <li><a href="https://opg.optica.org/oe/fulltext.cfm?uri=oe-25-16-19444&amp;id=370398">WINDOW: Wideband Demodulator for Optical Waveforms</a>
+        <span><b>Omri Lev</b>, Tal Wiener, Deborah Cohen, Yonina C. Eldar. Optics Express 25(16), 2017</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="background">
+  <h2>Background</h2>
+  <div>
+    <h3>Experience</h3>
+    <dl>
+      <dt>2026–present</dt><dd><b>Postdoctoral fellow, Weizmann Institute of Science</b>, Department of Math &amp; CS, hosted by <a href="https://www.wisdom.weizmann.ac.il/~naor/">Prof. Moni Naor</a>. Differential privacy, private inference, fine-grained cryptography, and optimization.</dd>
+      <dt>Summers 2024, 2025</dt><dd><b>Intern, Apple</b>, Cupertino, CA. Deep learning for signal processing.</dd>
+      <dt>2016–2022</dt><dd><b>Elite R&amp;D unit, Israel Defense Forces</b>, Tel Aviv. Wireless algorithm engineer, logic designer, and team leader.</dd>
+      <dt>2014–2016</dt><dd><b>Junior engineer</b>, Israel. Signal processing and wireless communications.</dd>
+    </dl>
+    <h3>Education</h3>
+    <dl>
+      <dt>2024–2026</dt><dd><b>PhD in EECS, MIT</b>, advised by <a href="https://www.ashiawilson.com/">Prof. Ashia C. Wilson</a></dd>
+      <dt>2022–2024</dt><dd><b>MSc in EECS, MIT</b></dd>
+      <dt>2017–2021</dt><dd><b>MSc in Electrical Engineering, Tel Aviv University</b>, <i>magna cum laude</i>, advised by <a href="https://khina.sites.tau.ac.il/">Prof. Anatoly Khina</a></dd>
+      <dt>2012–2016</dt><dd><b>BSc in Electrical Engineering, Technion</b>, <i>magna cum laude</i></dd>
+    </dl>
+    <h3>Teaching assistant, MIT</h3>
+    <dl>
+      <dt>Spring 2025</dt><dd>Statistics, Computation, and Applications (6.3730)</dd>
+      <dt>Winter 2024</dt><dd>AI, Decision-Making, and Society (6.3950)</dd>
+      <dt>Spring 2024</dt><dd>Introduction to Statistical Data Analysis (6.3720)</dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Omri Lev · <a href="mailto:omri.lev@weizmann.ac.il">omri.lev@weizmann.ac.il</a> · <a href="mailto:omrilev@mit.edu">omrilev@mit.edu</a></p>
+</footer>
+</body>
+</html>
