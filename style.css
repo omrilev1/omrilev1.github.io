@@ -30,9 +30,9 @@ h1{font-size:clamp(44px,7vw,76px);margin:0 0 12px;letter-spacing:-.02em;line-hei
 .intro .links{margin-top:28px}
 .links a{padding-block:4px}
 
-section{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px 48px;padding-block:64px;border-bottom:1px solid var(--line)}
+section{display:grid;grid-template-columns:180px minmax(0,1fr);gap:20px 36px;padding-block:64px;border-bottom:1px solid var(--line)}
 section:last-child{border:0}
-section>div{max-width:720px}
+section>div{max-width:800px}
 h2{font-size:28px;margin:0}
 h3{font-size:20px;margin:48px 0 20px;color:var(--plum)}
 section>div>h3:first-child{margin-top:4px}
