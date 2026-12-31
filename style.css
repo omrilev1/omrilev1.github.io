@@ -49,7 +49,7 @@ mark{background:var(--plum);color:var(--bg);padding:1px 8px;border-radius:3px;fo
 .papers li{margin-bottom:20px}
 .papers li>a{font-weight:600}
 .papers span{display:block}
-dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px 20px;margin:0}
+dl{display:grid;grid-template-columns:172px minmax(0,1fr);gap:12px 20px;margin:0}
 dt{color:var(--soft)}
 dd{margin:0}
 dd b{font-weight:600}
